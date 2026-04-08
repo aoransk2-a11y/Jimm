@@ -1,0 +1,5 @@
+{
+  "name": "Jumma",
+  "description": "A real-time, voice-to-voice AI assistant named Jumma with a sassy, witty, and flirty personality.",
+  "requestFramePermissions": ["microphone"]
+}
